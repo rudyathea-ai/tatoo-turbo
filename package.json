@@ -1,0 +1,15 @@
+{
+  "name": "tatou-turbo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tatou Turbo, jeu de course et de plateforme 2D pour Android",
+  "dependencies": {
+    "@capacitor-community/admob": "latest",
+    "@capacitor/android": "latest",
+    "@capacitor/core": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "latest",
+    "@capacitor/cli": "latest"
+  }
+}

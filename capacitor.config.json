@@ -1,0 +1,9 @@
+{
+  "appId": "com.rudyathea.tatouturbo",
+  "appName": "Tatou Turbo",
+  "webDir": "www",
+  "backgroundColor": "#0b1624",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}
